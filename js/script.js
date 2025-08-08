@@ -98,6 +98,5 @@ document.addEventListener('DOMContentLoaded', () => {
             renderTasks(sortedTasks);
         }
     });
-
     renderTasks();
 });
